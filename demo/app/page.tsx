@@ -1,7 +1,8 @@
 import Image from "next/image";
+import ProductsPage from "./components/ProductsPage";
 
 export default function Home() {
   return (
-    <p>hello world</p>
+    <ProductsPage/>
   );
 }
